@@ -1,0 +1,92 @@
+Přejít na obsah
+Přihlásit se
+CS
+Občan
+Odborník
+Články
+Kontakty
+Časté dotazy
+Domů
+Katalog služeb
+Dostupnost služeb
+Dostupnost služeb
+Produkční prostředí (PROD)
+Měřené období: 12. 12. 2026, 9:35 – 9:50
+Dočasné úložiště API	v1.0	https://api.csez.gov.cz/docasneUloziste/api/v1/	
+V pořádku
+
+Elektronické lékařské posudky API	v3.0	https://api.csez.gov.cz/elektronickePosudky/api/v3/	
+V pořádku
+
+Elektronické lékařské posudky API	v2.0	https://api.csez.gov.cz/elektronickePosudky/api/v2/	
+V pořádku
+
+Elektronické lékařské posudky API	v1.0	https://api.csez.gov.cz/elektronickePosudky/api/v1/	
+V pořádku
+
+eŽádanka API	v1.0	https://api.csez.gov.cz/eZadanky/api/v1/	
+V pořádku
+
+Interní rozhraní JSU	v1.0	https://jsuint-auth-ez.csez.cz/	
+V pořádku
+
+Veřejné rozhraní JSU	v1.0	https://auth.ezdravi.gov.cz/	
+V pořádku
+
+Kmenový registr pacientů API	v3.0	https://api.csez.gov.cz/krp/api/v3/	
+V pořádku
+
+Kmenový registr pacientů API	v2.0	https://api.csez.gov.cz/krp/api/v2/	
+V pořádku
+
+Kmenový registr poskytovatelů zdravotních služeb API	v2.0	https://api.csez.gov.cz/krpzs/api/v2/	
+V pořádku
+
+Kmenový registr zdravotnických pracovníků API	v3.0	https://api.csez.gov.cz/krzp/api/v3/	
+V pořádku
+
+Kmenový registr zdravotnických pracovníků API	v2.0	https://api.csez.gov.cz/krzp/api/v2/	
+V pořádku
+
+API Notifikační služby	v1.0	https://api.csez.gov.cz/notifikace/api/v1/	
+V pořádku
+
+Registr oprávnění API	v1.0	https://api.csez.gov.cz/registrOpravneni/api/v1/	
+V pořádku
+
+Registr oprávnění NCPeH API	v1.0	https://api.csez.gov.cz/registrOpravneniNcpeh/api/v1/	
+V pořádku
+
+API pro Sdílený zdravotní záznam	v3.0	https://api.csez.gov.cz/sdilenyZdravotniZaznam/api/v3/	
+V pořádku
+
+API pro Sdílený zdravotní záznam	v2.0	https://api.csez.gov.cz/sdilenyZdravotniZaznam/api/v2/	
+V pořádku
+
+API pro Sdílený zdravotní záznam	v1.0	https://api.csez.gov.cz/sdilenyZdravotniZaznam/api/v1/	
+V pořádku
+
+EZCA II - Správa certifikátů API	v1.0	https://api.csez.gov.cz/ezca2Certifikaty/api/v1/	
+V pořádku
+
+EZCA II API	v1.0	https://api.csez.gov.cz/ezca2/api/v1/	
+V pořádku
+
+Terminologie API	v1.1	https://apio.csez.gov.cz/terminologie/	
+V pořádku
+Informace
+Cookies
+Prohlášení o ochraně OÚ
+Prohlášení o přístupnosti
+Nápověda a pomoc
+Kontakty
+Manuál EZ pro PZS
+Časté dotazy
+Mapa webu
+Provozní dokumentace Integrovaného datového rozhraní
+Důležité odkazy
+
+2026 © Digitální a informační agentura • Informace jsou poskytovány v souladu se zákonem č. 106/1999 Sb., o svobodném přístupu k informacím.
+
+Verze 1.0.0
+Využit Design system 4.2

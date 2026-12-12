@@ -1,0 +1,66 @@
+ČESKÁ SPRÁVA SOCIÁLNÍHO ZABEZPEČENÍ
+Aktuální stav systému
+
+Aktuální stav systému poskytuje statistické informace o zpracování jednotlivých služeb za uplynulých 5 minut.
+
+Vysvětlení stavů služeb:
+
+V POŘÁDKU – za posledních 5 minut služba pracovala obvyklým způsobem.
+VÝSKYT CHYB – za posledních 5 minut skončilo chybou na straně ČSSZ více požadavků než obvykle. Služba může fungovat s omezením nebo jen pro část požadavků.
+MNOHO CHYB – za posledních 5 minut skončil chybou na straně ČSSZ výrazně vyšší podíl požadavků než obvykle. Služba pravděpodobně nefunguje nebo funguje jen částečně.
+Stav platný k 12. 12. 2026 9:50:00
+Služby eNeschopenky a nemocenského pojištění
+Dostupnost B2B služeb
+IkreDpnNotifikace
+V POŘÁDKU
+NORMÁLNÍ ODEZVY
+IkreDpnPripravPodani
+V POŘÁDKU
+NORMÁLNÍ ODEZVY
+IkreDpnSpravaIcpe
+V POŘÁDKU
+NORMÁLNÍ ODEZVY
+IkreDpnVratAdresuPojistence
+V POŘÁDKU
+NORMÁLNÍ ODEZVY
+IkreDpnVratDetailPripadu
+V POŘÁDKU
+NORMÁLNÍ ODEZVY
+IkreDpnVratNeukonceneDpn
+V POŘÁDKU
+NORMÁLNÍ ODEZVY
+IkreDpnVratPodani
+V POŘÁDKU
+NORMÁLNÍ ODEZVY
+IkreDpnVratPripady
+V POŘÁDKU
+NORMÁLNÍ ODEZVY
+IkreDpnVratZamestnavatelePojistence
+V POŘÁDKU
+NORMÁLNÍ ODEZVY
+IkreNpPripravPodani
+V POŘÁDKU
+NORMÁLNÍ ODEZVY
+IkreNpVratPodani
+V POŘÁDKU
+NORMÁLNÍ ODEZVY
+Služby pro zaměstnavatele
+Dostupnost rozhraní APEP
+/vrep/poll
+V POŘÁDKU
+NORMÁLNÍ ODEZVY
+/vrep/submission
+V POŘÁDKU
+NORMÁLNÍ ODEZVY
+/vrep/ws/public.svc
+MNOHO CHYB
+NORMÁLNÍ ODEZVY
+Interní zpracování podání
+V POŘÁDKU
+NORMÁLNÍ ODEZVY
+ePortál
+Dostupnost stránek ePortálu
+V POŘÁDKU
+NORMÁLNÍ ODEZVY
+ZPĚT
+© Česká správa sociálního zabezpečení
